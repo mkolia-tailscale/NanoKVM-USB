@@ -19,7 +19,7 @@ export const GermanCharCodes: Record<string, GermanKeyMapping> = {
   3: { code: 0x20 },
   '§': { code: 0x20, shift: true },
   4: { code: 0x21 },
-  '$': { code: 0x21, shift: true },
+  $: { code: 0x21, shift: true },
   5: { code: 0x22 },
   '%': { code: 0x22, shift: true },
   6: { code: 0x23 },
@@ -115,7 +115,7 @@ export const GermanCharCodes: Record<string, GermanKeyMapping> = {
   '.': { code: 0x37 },
   ':': { code: 0x37, shift: true },
   '-': { code: 0x38 },
-  '_': { code: 0x38, shift: true },
+  _: { code: 0x38, shift: true },
   '<': { code: 0x64 },
   '>': { code: 0x64, shift: true }
 }

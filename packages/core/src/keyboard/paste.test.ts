@@ -1,7 +1,11 @@
 import { describe, expect, it } from 'vitest'
 
 import { GermanCharCodes } from './charCodes.de'
-import { getClipboardMapping, pasteClipboardText, UnsupportedClipboardCharacterError } from './paste'
+import {
+  getClipboardMapping,
+  pasteClipboardText,
+  UnsupportedClipboardCharacterError
+} from './paste'
 
 const released = [0, 0, 0, 0, 0, 0, 0, 0]
 const report = (modifier: number, code: number): number[] => [modifier, 0, code, 0, 0, 0, 0, 0]
