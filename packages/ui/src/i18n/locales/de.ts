@@ -39,6 +39,9 @@ const de = {
     },
     keyboard: {
       paste: 'Einfügen',
+      pasteLayout: 'Ziellayout',
+      pasteUnsupported: 'Die Zwischenablage enthält nicht unterstützte Zeichen. Nichts gesendet.',
+      pasteFailed: 'Einfügen fehlgeschlagen. Verbindung und Zwischenablage prüfen.',
       virtualKeyboard: 'Virtuelle Tastatur',
       shortcut: {
         title: 'Tastenkürzel',
