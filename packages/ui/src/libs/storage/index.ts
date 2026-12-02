@@ -1,5 +1,7 @@
+import type { ClipboardLayout } from '@nanokvm/core'
 import type { Resolution, Rotation } from '@/types'
 
+const CLIPBOARD_LAYOUT_KEY = 'nanokvm-usb-clipboard-layout'
 const LANGUAGE_KEY = 'nanokvm-usb-language'
 const VIDEO_DEVICE_ID_KEY = 'nanokvm-usb-video-device-id'
 const VIDEO_RESOLUTION_KEY = 'nanokvm-usb-video-resolution'
@@ -26,6 +28,14 @@ const LEGACY_KEYBOARD_SHORTCUT_KEY = 'nanokvm-usb-keyboard-shortcuts'
 type ItemWithExpiry = {
   value: string
   expiry: number
+}
+
+export function getClipboardLayout(): ClipboardLayout {
+  return localStorage.getItem(CLIPBOARD_LAYOUT_KEY) === 'us' ? 'us' : 'de'
+}
+
+export function setClipboardLayout(layout: ClipboardLayout): void {
+  localStorage.setItem(CLIPBOARD_LAYOUT_KEY, layout)
 }
 
 export function getLanguage(): string | null {
@@ -211,6 +221,7 @@ export function setSkipUpdate(skip: boolean): void {
 }
 
 export function clearAllSettings(): void {
+  localStorage.removeItem(CLIPBOARD_LAYOUT_KEY)
   localStorage.removeItem(LANGUAGE_KEY)
   localStorage.removeItem(VIDEO_DEVICE_ID_KEY)
   localStorage.removeItem(VIDEO_RESOLUTION_KEY)

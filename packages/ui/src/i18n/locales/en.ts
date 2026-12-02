@@ -50,6 +50,9 @@ const en = {
     },
     keyboard: {
       paste: 'Paste',
+      pasteLayout: 'Target layout',
+      pasteUnsupported: 'Clipboard contains unsupported characters. Nothing was sent.',
+      pasteFailed: 'Paste failed. Check the connection and clipboard permission.',
       virtualKeyboard: 'Keyboard',
       shortcut: {
         title: 'Shortcuts',
